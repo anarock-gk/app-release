@@ -10,6 +10,7 @@
 | `auro` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/auro-latest/app-release.apk) |
 | `birla` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/birla-latest/app-release.apk) |
 | `brigade` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk) |
+| `cressWell` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/cressWell-latest/app-release.apk) |
 | `danube` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/danube-latest/app-release.apk) |
 | `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
 | `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
