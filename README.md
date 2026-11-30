@@ -1,17 +1,15 @@
-# App Releases List
+# App Release - danube (v2.5.0)
 
-| Flavor Name | Version | Release Link |
-| :--- | :--- | :--- |
-| `acGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) |
-| `acIn` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) |
-| `acb` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) |
-| `auro` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/auro-latest/app-release.apk) |
-| `birla` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/birla-latest/app-release.apk) |
-| `brigade` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk) |
-| `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
-| `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
-| `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
-| `samana` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/samana-latest/app-release.apk) |
-| `shephered` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/shephered-latest/app-release.apk) |
-| `stratum` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/stratum-latest/app-release.apk) |
-| `taraf` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/taraf-latest/app-release.apk) |
+This GitHub Release contains the release build for flavor **danube** version **2.5.0**.
+
+- **Flavor**: `danube`
+- **Version**: `2.5.0`
+- **Force Update Version**: `2.5.0`
+- **APK Name**: `Danube-2.5.0.apk`
+- **Checksum (SHA-256)**: `U9awG4Jdk9kz1D6Jhy4elRMin1bxdYOiIofafxHkw6g`
+- **Last Updated**: `2026-11-30 17:58:18`
+
+## Direct Release Download Link
+
+- **GitHub Release Constant Direct APK**:
+  `https://github.com/anarock-gk/app-release/releases/download/danube-latest/app-release.apk`
