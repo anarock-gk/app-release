@@ -1,7 +1,15 @@
-# App Releases List
+# App Release - brigade (v2.5.0)
 
-| Flavor Name | Version | Release Link |
-| :--- | :--- | :--- |
-| `acGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) |
-| `acIn` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) |
-| `acb` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) |
+This GitHub Release contains the release build for flavor **brigade** version **2.5.0**.
+
+- **Flavor**: `brigade`
+- **Version**: `2.5.0`
+- **Force Update Version**: `2.5.0`
+- **APK Name**: `Brigade-2.5.0.apk`
+- **Checksum (SHA-256)**: `djookR5f5dmqj_c01o27goxzAD4ctuE4j-zqWItwmcE`
+- **Last Updated**: `2026-11-30 15:31:27`
+
+## Direct Release Download Link
+
+- **GitHub Release Constant Direct APK**:
+  `https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk`
