@@ -5,6 +5,7 @@
 | `acGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) |
 | `acIn` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) |
 | `acb` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) |
+| `afre` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/afre-latest/app-release.apk) |
 | `amwajIraq` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/amwajIraq-latest/app-release.apk) |
 | `auro` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/auro-latest/app-release.apk) |
 | `birla` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/birla-latest/app-release.apk) |
