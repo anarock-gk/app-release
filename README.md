@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **acb** version **2.5.
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Acb-2.5.0.apk`
-- **Checksum (SHA-256)**: `m9Tgt-atHFheQRlPz8Dvv2JdZ7wdi8GbRagF_DqKpoU`
-- **Last Updated**: `2026-11-30 15:24:07`
+- **Checksum (SHA-256)**: `xAvOo7w5yLpkWzYDaxSrYXYTUrn70WzmC-y-a7LoSW4`
+- **Last Updated**: `2026-11-30 20:02:21`
 
 ## Direct Release Download Link
 
