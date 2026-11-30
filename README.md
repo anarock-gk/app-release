@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **stratum** version **
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Stratum-2.5.0.apk`
-- **Checksum (SHA-256)**: `lZ7roQXzl5NbOWy8P_w5ekP-u3yHwQPEliVBUSosBA4`
-- **Last Updated**: `2026-11-30 16:50:45`
+- **Checksum (SHA-256)**: `cSc4NsKPeK-XNIeF-XwGhR3y6SW3tAFn9lyemlw2YFM`
+- **Last Updated**: `2026-11-30 23:20:37`
 
 ## Direct Release Download Link
 
