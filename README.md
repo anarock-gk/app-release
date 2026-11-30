@@ -1,19 +1,15 @@
-# App Releases List
+# App Release - afre (v2.5.0)
 
-| Flavor Name | Version | Release Link |
-| :--- | :--- | :--- |
-| `acGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) |
-| `acIn` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) |
-| `acb` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) |
-| `amwajIraq` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/amwajIraq-latest/app-release.apk) |
-| `auro` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/auro-latest/app-release.apk) |
-| `birla` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/birla-latest/app-release.apk) |
-| `brigade` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk) |
-| `danube` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/danube-latest/app-release.apk) |
-| `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
-| `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
-| `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
-| `samana` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/samana-latest/app-release.apk) |
-| `shephered` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/shephered-latest/app-release.apk) |
-| `stratum` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/stratum-latest/app-release.apk) |
-| `taraf` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/taraf-latest/app-release.apk) |
+This GitHub Release contains the release build for flavor **afre** version **2.5.0**.
+
+- **Flavor**: `afre`
+- **Version**: `2.5.0`
+- **Force Update Version**: `2.5.0`
+- **APK Name**: `Afre-2.5.0.apk`
+- **Checksum (SHA-256)**: `gTxYp6yjg6EW7K1yFMl3gpgg9axY8vnX-hbZrKcegsI`
+- **Last Updated**: `2026-11-30 18:14:27`
+
+## Direct Release Download Link
+
+- **GitHub Release Constant Direct APK**:
+  `https://github.com/anarock-gk/app-release/releases/download/afre-latest/app-release.apk`
