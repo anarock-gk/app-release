@@ -14,6 +14,7 @@
 | `danube` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/danube-latest/app-release.apk) |
 | `dlf` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/dlf-latest/app-release.apk) |
 | `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
+| `embassy` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/embassy-latest/app-release.apk) |
 | `gera` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/gera-latest/app-release.apk) |
 | `ibcMoss` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/ibcMoss-latest/app-release.apk) |
 | `koltePatil` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/koltePatil-latest/app-release.apk) |
