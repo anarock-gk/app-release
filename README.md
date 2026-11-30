@@ -11,4 +11,5 @@
 | `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
 | `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
 | `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
+| `shephered` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/shephered-latest/app-release.apk) |
 | `stratum` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/stratum-latest/app-release.apk) |
