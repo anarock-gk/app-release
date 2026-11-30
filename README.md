@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **emaar** version **2.
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Emaar-2.5.0.apk`
-- **Checksum (SHA-256)**: `Cg4-2zmRJSW85p5cMFDXKQOrJLS6813IBC_l2AcRrG0`
-- **Last Updated**: `2026-11-30 15:51:49`
+- **Checksum (SHA-256)**: `s99rSWEBKGhkfDrsGxFvkRceRBgpXnTLTK4fG-a2ums`
+- **Last Updated**: `2026-11-30 22:26:08`
 
 ## Direct Release Download Link
 
