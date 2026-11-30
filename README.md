@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **shephered** version 
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Shephered-2.5.0.apk`
-- **Checksum (SHA-256)**: `GxPiZJJ7eVCQZGa_zBHATSl7hdFyghQIQrPfIor9eVg`
-- **Last Updated**: `2026-11-30 17:32:58`
+- **Checksum (SHA-256)**: `K2aPJFHJvJ7-fIdU3Y_w2UZP31eMOZjnvw7vm63OEw4`
+- **Last Updated**: `2026-11-30 23:28:31`
 
 ## Direct Release Download Link
 
