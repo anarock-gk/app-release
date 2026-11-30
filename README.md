@@ -10,3 +10,4 @@
 | `brigade` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk) |
 | `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
 | `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
+| `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
