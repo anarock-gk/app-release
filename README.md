@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **afre** version **2.5
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Afre-2.5.0.apk`
-- **Checksum (SHA-256)**: `gTxYp6yjg6EW7K1yFMl3gpgg9axY8vnX-hbZrKcegsI`
-- **Last Updated**: `2026-11-30 18:14:27`
+- **Checksum (SHA-256)**: `TsD4bB7_27rpewsKzJK1EbOSYupH6_zq827EfVuXQTk`
+- **Last Updated**: `2026-12-01 00:08:15`
 
 ## Direct Release Download Link
 
