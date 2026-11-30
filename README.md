@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **danube** version **2
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Danube-2.5.0.apk`
-- **Checksum (SHA-256)**: `U9awG4Jdk9kz1D6Jhy4elRMin1bxdYOiIofafxHkw6g`
-- **Last Updated**: `2026-11-30 17:58:18`
+- **Checksum (SHA-256)**: `4gdupYhAGtiGOySLW7WrYUMSkFbeNzqcLV0-cb-EZZY`
+- **Last Updated**: `2026-11-30 23:51:08`
 
 ## Direct Release Download Link
 
