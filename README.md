@@ -20,6 +20,7 @@
 | `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
 | `samana` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/samana-latest/app-release.apk) |
 | `shephered` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/shephered-latest/app-release.apk) |
+| `signGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/signGlobal-latest/app-release.apk) |
 | `spark` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/spark-latest/app-release.apk) |
 | `stratum` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/stratum-latest/app-release.apk) |
 | `taraf` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/taraf-latest/app-release.apk) |
