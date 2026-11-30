@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **brigade** version **
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Brigade-2.5.0.apk`
-- **Checksum (SHA-256)**: `o3JlQ6kSQATxm5dfAdXEB32Df0OyJoqGxG8xCUCG27A`
-- **Last Updated**: `2026-11-30 20:23:43`
+- **Checksum (SHA-256)**: `rFuDCfrqs-CUV3idQ6YZL7Jn3sly-EIuuXAklvOhams`
+- **Last Updated**: `2026-11-30 22:04:45`
 
 ## Direct Release Download Link
 
