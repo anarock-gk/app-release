@@ -1,14 +1,15 @@
-# App Releases List
+# App Release - shephered (v2.5.0)
 
-| Flavor Name | Version | Release Link |
-| :--- | :--- | :--- |
-| `acGlobal` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) |
-| `acIn` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) |
-| `acb` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) |
-| `auro` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/auro-latest/app-release.apk) |
-| `birla` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/birla-latest/app-release.apk) |
-| `brigade` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/brigade-latest/app-release.apk) |
-| `emaar` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/emaar-latest/app-release.apk) |
-| `mahindra` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/mahindra-latest/app-release.apk) |
-| `purava` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/purava-latest/app-release.apk) |
-| `stratum` | `2.5.0` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/stratum-latest/app-release.apk) |
+This GitHub Release contains the release build for flavor **shephered** version **2.5.0**.
+
+- **Flavor**: `shephered`
+- **Version**: `2.5.0`
+- **Force Update Version**: `2.5.0`
+- **APK Name**: `Shephered-2.5.0.apk`
+- **Checksum (SHA-256)**: `GxPiZJJ7eVCQZGa_zBHATSl7hdFyghQIQrPfIor9eVg`
+- **Last Updated**: `2026-11-30 17:32:58`
+
+## Direct Release Download Link
+
+- **GitHub Release Constant Direct APK**:
+  `https://github.com/anarock-gk/app-release/releases/download/shephered-latest/app-release.apk`
