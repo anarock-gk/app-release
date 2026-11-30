@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **taraf** version **2.
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Taraf-2.5.0.apk`
-- **Checksum (SHA-256)**: `3lsXhsC7oh377-mq83MWsuJpntCsyZ2wwwEc8uECkSU`
-- **Last Updated**: `2026-11-30 17:41:17`
+- **Checksum (SHA-256)**: `DPL0ww6BnNjh5_8ByNphP96iHm96mYdAKIEjlHWwsRo`
+- **Last Updated**: `2026-11-30 23:34:50`
 
 ## Direct Release Download Link
 
