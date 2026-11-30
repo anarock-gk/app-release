@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **cressWell** version 
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `CressWell-2.5.0.apk`
-- **Checksum (SHA-256)**: `f9qqzpGG0WLzssEFuIPSXZZacHsMc5gbTvnmAHUbAbo`
-- **Last Updated**: `2026-11-30 18:22:16`
+- **Checksum (SHA-256)**: `zYg6Ake_mRxJGfGaeuM-4Gp6zXbXdIf7eTCwTrZW2_g`
+- **Last Updated**: `2026-12-01 00:14:16`
 
 ## Direct Release Download Link
 
