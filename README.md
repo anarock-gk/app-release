@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **signGlobal** version
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `SignGlobal-2.5.0.apk`
-- **Checksum (SHA-256)**: `Mx5inmZMxkldHeXpiRPbuqlrShEVVimtYLel_PZS5xU`
-- **Last Updated**: `2026-11-30 22:56:28`
+- **Checksum (SHA-256)**: `6R-4RbXMDEPIJjnQ51P4trBjye8olMhTRDQLuoFZafQ`
+- **Last Updated**: `2026-12-02 21:37:01`
 
 ## Direct Release Download Link
 
