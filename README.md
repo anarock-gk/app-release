@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **acIn** version **2.5
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `AcIn-2.5.0.apk`
-- **Checksum (SHA-256)**: `xg9I1CzmdLMXgDGzAiXzWXHNUrSi-9Uh4rK3qQzHs60`
-- **Last Updated**: `2026-11-30 21:35:22`
+- **Checksum (SHA-256)**: `z1GeSub1SsULbo2zBynnzrWcGTuAZmN3jxMwFo8LFI0`
+- **Last Updated**: `2026-12-02 20:26:43`
 
 ## Direct Release Download Link
 
