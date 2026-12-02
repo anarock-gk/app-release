@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **purava** version **2
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Purava-2.5.0.apk`
-- **Checksum (SHA-256)**: `v3J8zpTDPbZSXPjRHA6XMRqOeBNfVCcvGNuGHCKS2r4`
-- **Last Updated**: `2026-11-30 22:51:57`
+- **Checksum (SHA-256)**: `khV_XRfvsJQ7Efjt5A4JanMixltnBF26CVmz2VFWiW0`
+- **Last Updated**: `2026-12-02 21:30:21`
 
 ## Direct Release Download Link
 
