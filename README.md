@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **koltePatil** version
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `KoltePatil-2.5.0.apk`
-- **Checksum (SHA-256)**: `CJK5HxWU72sMMMdfQ5GmmCA1Kdyb6WsrdlJ3BkbXp3E`
-- **Last Updated**: `2026-11-30 22:38:16`
+- **Checksum (SHA-256)**: `3ECXYkAn9LGtYAv1NxfNZ81fY1qBsyFKbcfiAYKnc-M`
+- **Last Updated**: `2026-12-02 21:17:09`
 
 ## Direct Release Download Link
 
