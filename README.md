@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **amwajDubai** version
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `AmwajDubai-2.5.0.apk`
-- **Checksum (SHA-256)**: `8Kfi9rWQyq76w98XOm0J-mo8fJ55ZbcDUHSCQE4kryA`
-- **Last Updated**: `2026-11-30 23:09:33`
+- **Checksum (SHA-256)**: `zgMxVZymK3ibHFS8xQXXI4I8TOTYrLpjXPCJ5yM_CG8`
+- **Last Updated**: `2026-12-02 21:44:08`
 
 ## Direct Release Download Link
 
