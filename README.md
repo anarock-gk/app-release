@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **amwajIraq** version 
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `AmwajIraq-2.5.0.apk`
-- **Checksum (SHA-256)**: `vxVJbUXr3hxXvJmpdpv0hT9-iUBuftDEOuy9lBdFUM0`
-- **Last Updated**: `2026-11-30 23:56:58`
+- **Checksum (SHA-256)**: `5_OjzseI3iuz9Myw0x0Jur0FMYKQF_3_BT-fIre8LzQ`
+- **Last Updated**: `2026-12-02 22:30:10`
 
 ## Direct Release Download Link
 
