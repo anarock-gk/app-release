@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **samana** version **2
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Samana-2.5.0.apk`
-- **Checksum (SHA-256)**: `GJbuhVQO4vnHzLcFoI3WnFzSPjjGRWHnnRYjbBeV4J8`
-- **Last Updated**: `2026-11-30 23:41:47`
+- **Checksum (SHA-256)**: `3yJwRNjChGMHB6RBa68T94AG1m39-QekxHUxwA_H_3s`
+- **Last Updated**: `2026-12-02 22:17:09`
 
 ## Direct Release Download Link
 
