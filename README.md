@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **mahindra** version *
 - **Version**: `2.5.0`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Mahindra-2.5.0.apk`
-- **Checksum (SHA-256)**: `03dcgpYhcZRudzHPppeTq_FxcOa5Cv6LbyiBzF5DuSw`
-- **Last Updated**: `2026-11-30 22:45:28`
+- **Checksum (SHA-256)**: `T_S-FV4ApRo-ETjn1AED_G5WyLY-F-2lPeVlj41PiUw`
+- **Last Updated**: `2026-12-02 21:23:34`
 
 ## Direct Release Download Link
 
