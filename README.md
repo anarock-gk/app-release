@@ -1,13 +1,13 @@
-# App Release - amwajDubai (v2.5.0)
+# App Release - amwajDubai (v2.5.1)
 
-This GitHub Release contains the release build for flavor **amwajDubai** version **2.5.0**.
+This GitHub Release contains the release build for flavor **amwajDubai** version **2.5.1**.
 
 - **Flavor**: `amwajDubai`
-- **Version**: `2.5.0`
+- **Version**: `2.5.1`
 - **Force Update Version**: `2.5.0`
-- **APK Name**: `AmwajDubai-2.5.0.apk`
-- **Checksum (SHA-256)**: `zgMxVZymK3ibHFS8xQXXI4I8TOTYrLpjXPCJ5yM_CG8`
-- **Last Updated**: `2026-12-02 21:44:08`
+- **APK Name**: `AmwajDubai-2.5.1.apk`
+- **Checksum (SHA-256)**: `I2KOMmkravuzoqnGjXvH3FKtnv_BPCD2pvhjxUeDXZU`
+- **Last Updated**: `2026-12-05 17:09:57`
 
 ## Direct Release Download Link
 
