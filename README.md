@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **ibcMoss** version **
 - **Version**: `2.5.1`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `IbcMoss-2.5.1.apk`
-- **Checksum (SHA-256)**: `oFUYNXpJ3djtwFiHJl2Zb3KHz96yQHN3UmB6l3A0BLo`
-- **Last Updated**: `2026-12-05 15:29:22`
+- **Checksum (SHA-256)**: `PpPOs2smzFVgXU7f6dqxSKVBh3hll-lzdzZCaQtdSkE`
+- **Last Updated**: `2026-12-05 16:55:37`
 
 ## Direct Release Download Link
 
