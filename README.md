@@ -1,13 +1,13 @@
-# App Release - embassy (v2.5.2)
+# App Release - embassy (v2.5.3)
 
-This GitHub Release contains the release build for flavor **embassy** version **2.5.2**.
+This GitHub Release contains the release build for flavor **embassy** version **2.5.3**.
 
 - **Flavor**: `embassy`
-- **Version**: `2.5.2`
+- **Version**: `2.5.3`
 - **Force Update Version**: `2.5.0`
-- **APK Name**: `Embassy-2.5.2.apk`
-- **Checksum (SHA-256)**: `gEW_BURJkEwZOuH0dEMNZUIribU5SnUJfIcGT8oTFAI`
-- **Last Updated**: `2026-12-08 16:38:37`
+- **APK Name**: `Embassy-2.5.3.apk`
+- **Checksum (SHA-256)**: `sx2aru5TrF3mI8SwJ5MK7TsPnlhQNytI6mzqMBhtB0A`
+- **Last Updated**: `2026-12-18 11:12:31`
 
 ## Direct Release Download Link
 
