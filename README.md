@@ -1,13 +1,13 @@
-# App Release - spark (v2.5.3)
+# App Release - spark (v2.5.4)
 
-This GitHub Release contains the release build for flavor **spark** version **2.5.3**.
+This GitHub Release contains the release build for flavor **spark** version **2.5.4**.
 
 - **Flavor**: `spark`
-- **Version**: `2.5.3`
+- **Version**: `2.5.4`
 - **Force Update Version**: `2.5.0`
-- **APK Name**: `Spark-2.5.3.apk`
-- **Checksum (SHA-256)**: `PwvBtqQtePBBReO5eBTwsdGtY5aEKtAvRDICEL8Z-S4`
-- **Last Updated**: `2026-12-18 10:47:46`
+- **APK Name**: `Spark-2.5.4.apk`
+- **Checksum (SHA-256)**: `RpqiUNpSwy3UCZIoJexdsd9DhSUjzlHds8Gn_RzF1GI`
+- **Last Updated**: `2026-12-22 18:21:39`
 
 ## Direct Release Download Link
 
