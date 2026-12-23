@@ -6,8 +6,8 @@ This GitHub Release contains the release build for flavor **spark** version **2.
 - **Version**: `2.5.4`
 - **Force Update Version**: `2.5.0`
 - **APK Name**: `Spark-2.5.4.apk`
-- **Checksum (SHA-256)**: `_cwatIa9PTEZnW5hU9Cme3Bx7dKWpyx70_39aIqc8GU`
-- **Last Updated**: `2026-12-23 13:37:50`
+- **Checksum (SHA-256)**: `u0GYTz_I7KpCpXaQcDogp245OxlPec7-edN3NU_kMg0`
+- **Last Updated**: `2026-12-23 14:04:56`
 
 ## Direct Release Download Link
 
