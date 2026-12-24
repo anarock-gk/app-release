@@ -2,7 +2,7 @@
 
 | S.No. | Product Name | Version | Build Update Date & Time | Release Link | Copy Link |
 | :---: | :--- | :---: | :---: | :---: | :--- |
-| 1 | `acGlobal` | `2.5.0` | `2026-12-02 20:33:22` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) | `https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk` |
+| 1 | `acGlobal` | `2.5.4` | `2026-12-24 19:02:59` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk) | `https://github.com/anarock-gk/app-release/releases/download/acGlobal-latest/app-release.apk` |
 | 2 | `acIn` | `2.5.4` | `2026-12-22 18:06:57` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk) | `https://github.com/anarock-gk/app-release/releases/download/acIn-latest/app-release.apk` |
 | 3 | `acb` | `2.5.3` | `2026-12-18 10:37:59` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk) | `https://github.com/anarock-gk/app-release/releases/download/acb-latest/app-release.apk` |
 | 4 | `afre` | `2.5.0` | `2026-12-02 22:38:07` | [Release Link](https://github.com/anarock-gk/app-release/releases/download/afre-latest/app-release.apk) | `https://github.com/anarock-gk/app-release/releases/download/afre-latest/app-release.apk` |
