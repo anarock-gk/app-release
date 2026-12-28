@@ -1,13 +1,13 @@
-# App Release - acb (v2.5.3)
+# App Release - acb (v2.5.4)
 
-This GitHub Release contains the release build for flavor **acb** version **2.5.3**.
+This GitHub Release contains the release build for flavor **acb** version **2.5.4**.
 
 - **Flavor**: `acb`
-- **Version**: `2.5.3`
+- **Version**: `2.5.4`
 - **Force Update Version**: `2.5.0`
-- **APK Name**: `Acb-2.5.3.apk`
-- **Checksum (SHA-256)**: `c3IzO5I92I8-uyiN90Za7gPOOCdKKbu32Ytw5b6EqvQ`
-- **Last Updated**: `2026-12-18 10:37:59`
+- **APK Name**: `Acb-2.5.4.apk`
+- **Checksum (SHA-256)**: `kZ-7vuaH6f1kXpYxzqAME-og2YHt1r9niWoGCiKcVrE`
+- **Last Updated**: `2026-12-28 18:21:16`
 
 ## Direct Release Download Link
 
