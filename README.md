@@ -1,13 +1,13 @@
-# App Release - ibcMoss (v2.5.3)
+# App Release - ibcMoss (v2.5.4)
 
-This GitHub Release contains the release build for flavor **ibcMoss** version **2.5.3**.
+This GitHub Release contains the release build for flavor **ibcMoss** version **2.5.4**.
 
 - **Flavor**: `ibcMoss`
-- **Version**: `2.5.3`
+- **Version**: `2.5.4`
 - **Force Update Version**: `2.5.0`
-- **APK Name**: `IbcMoss-2.5.3.apk`
-- **Checksum (SHA-256)**: `mH8aTLQr4aGukZdl0aJDJVSJuNAKOJ6uYpLLW8bqT84`
-- **Last Updated**: `2026-12-18 11:04:01`
+- **APK Name**: `IbcMoss-2.5.4.apk`
+- **Checksum (SHA-256)**: `LYTQrtPDF_SN9g_VznRWIKPQ1rL9dCCxJJdv-Oeum1k`
+- **Last Updated**: `2026-12-28 18:41:02`
 
 ## Direct Release Download Link
 
